@@ -76,3 +76,18 @@ Below are the structural snapshots captured during the workflow:
 ### Post-Docking Superposition
 ![After Docking Pose](images/After_Docking.png)
 *Figure 4: The docked conformation of Resveratrol showing perfect geometric fit in the allosteric interface.*
+
+
+## Visualizations & Academic Renders
+
+### 1. SIRT1 - Resveratrol Allosteric Docking Pose
+![Docking Pose](assets/sirt1_render.png)
+
+### 2. Electrostatic Potential Surface & Hydrogen Bond Interactions
+<p align="center">
+  <img src="assets/electrostatic.png" width="45%" />
+  <img src="assets/sirt1_interactions.png" width="45%" />
+</p>
+
+### 3. Ligand Pose Clustering (Conformational Overlay)
+![Pose Clustering](assets/docking_overlay.png)
