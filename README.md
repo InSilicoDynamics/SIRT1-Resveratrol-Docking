@@ -91,3 +91,7 @@ Below are the structural snapshots captured during the workflow:
 
 ### 3. Ligand Pose Clustering (Conformational Overlay)
 ![Pose Clustering](assets/docking_overlay.png)
+
+---
+
+[inSilico Dynamics: molecular docking service](https://insilico-dynamics.com/molecular-docking/)
